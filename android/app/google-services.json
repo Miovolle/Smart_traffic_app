@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "920459859069",
+    "firebase_url": "https://smart-traffic-app-1e540-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-traffic-app-1e540",
+    "storage_bucket": "smart-traffic-app-1e540.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920459859069:android:9a9ce4f73a74c7a71d4d14",
+        "android_client_info": {
+          "package_name": "com.example.smart_traffic_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJn14Po37KXXEOZtEi2cv6mloQhnW1Hbo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
